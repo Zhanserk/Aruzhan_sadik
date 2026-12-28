@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Түпнұсқа құжаттар (сайтқа public/docs арқылы шығады)
+new dock
